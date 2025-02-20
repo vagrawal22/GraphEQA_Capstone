@@ -1,0 +1,1752 @@
+[
+    {
+        "question": "What does the sign above the chairs say?",
+        "answer": "VISITORS PLEASE REPORT TO OFFICE BEFORE ENTERING",
+        "category": "object recognition",
+        "question_id": "65b58325-53e0-47ba-8b12-77be971078ea",
+        "episode_history": "000000"
+    },
+    {
+        "question": "What color is the fire suppression pipe?",
+        "answer": "Red",
+        "category": "attribute recognition",
+        "question_id": "e0109e49-f4ce-490c-b09d-8e12066327f6",
+        "episode_history": "000037"
+    },
+    {
+        "question": "What is the color of the chairs to the right?",
+        "answer": "Brown",
+        "category": "attribute recognition",
+        "question_id": "61b05ff1-2886-436e-b4db-05852c2c565b",
+        "episode_history": "000213"
+    },
+    {
+        "question": "How many flags are visible in the hallway?",
+        "answer": "Two",
+        "category": "object recognition",
+        "question_id": "56334fc8-097e-4c76-90cc-e1404ce48dfc",
+        "episode_history": "000198"
+    },
+    {
+        "question": "What is on the walls of the hall?",
+        "answer": "A framed certificate",
+        "category": "object recognition",
+        "question_id": "ea695828-d08e-49a1-a86d-75d176cbd586",
+        "episode_history": "000005"
+    },
+    {
+        "question": "Is there a water cooler to the right?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "476a8988-6a80-49b6-8631-dc2870771a92",
+        "episode_history": "000420"
+    },
+    {
+        "question": "What kind of chairs are on the right side of the hall?",
+        "answer": "Leather Chairs",
+        "category": "object recognition",
+        "question_id": "6dd0a346-c205-4408-9e1d-a58153309fdb",
+        "episode_history": "000550"
+    },
+    {
+        "question": "What is the dominant color of the floor?",
+        "answer": "Grey",
+        "category": "attribute recognition",
+        "question_id": "5fe283f0-4f42-4c22-8c54-38427c6b191d",
+        "episode_history": "000000"
+    },
+    {
+        "question": "What is to the left of the doors?",
+        "answer": "A grey wall",
+        "category": "spatial understanding",
+        "question_id": "611378ea-646c-43b2-988b-b837ba31f60e",
+        "episode_history": "000006"
+    },
+    {
+        "question": "What are the floors made of?",
+        "answer": "Tile",
+        "category": "attribute recognition",
+        "question_id": "9746aa85-6985-4b16-a7ba-20dd7de8dc4e",
+        "episode_history": "000031"
+    },
+    {
+        "question": "Are there any plants?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "088f82f2-08d6-4ced-9960-0895c72bd496",
+        "episode_history": "000010"
+    },
+    {
+        "question": "Are there flags?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "4a76752e-3177-435f-be55-272cfe3057d8",
+        "episode_history": "000050"
+    },
+    {
+        "question": "What type of glass is used for the office doors?",
+        "answer": "Frosted",
+        "category": "attribute recognition",
+        "question_id": "31a9b9b6-e95a-4232-aa71-e78e9677730e",
+        "episode_history": "000078"
+    },
+    {
+        "question": "How many black chairs are present?",
+        "answer": "3",
+        "category": "object recognition",
+        "question_id": "64d039fb-38c9-4a50-b856-24d914ff235d",
+        "episode_history": "000080"
+    },
+    {
+        "question": "What is behind the black bench?",
+        "answer": "A trash can",
+        "category": "object recognition",
+        "question_id": "a52a0b77-36c5-4e86-b26f-e5b9aa4bbf12",
+        "episode_history": "000076"
+    },
+    {
+        "question": "How many water dispensers are in the image?",
+        "answer": "1",
+        "category": "object recognition",
+        "question_id": "981a36ab-7a8f-429d-9366-74cc25df0b58",
+        "episode_history": "000120"
+    },
+    {
+        "question": "What colors are the flags?",
+        "answer": "Red, white, and blue",
+        "category": "attribute recognition",
+        "question_id": "98babf6d-894f-40b6-9d6f-1832f9043ac0",
+        "episode_history": "000276"
+    },
+    {
+        "question": "Is there a desk at the end of the hallway?",
+        "answer": "No",
+        "category": "spatial understanding",
+        "question_id": "0616bb60-d487-4b0b-8c58-ded25713f2ad",
+        "episode_history": "000342"
+    },
+    {
+        "question": "What is on the ceiling?",
+        "answer": "Lights",
+        "category": "object recognition",
+        "question_id": "d538dc54-fddd-419c-a22f-06d9210c3925",
+        "episode_history": "000395"
+    },
+    {
+        "question": "Are there any signs in the image?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "0e7df13c-2108-429f-85c6-555b113496f3",
+        "episode_history": "000120"
+    },
+    {
+        "question": "Are there any floor lamps in the hallway?",
+        "answer": "No",
+        "category": "object recognition",
+        "question_id": "578d02ff-6041-4ea2-89ac-93ca209170a5",
+        "episode_history": "000015"
+    },
+    {
+        "question": "What is at the end of the hall?",
+        "answer": "An Office",
+        "category": "spatial understanding",
+        "question_id": "edf301eb-9c2d-46aa-a6b8-89e758916311",
+        "episode_history": "000046"
+    },
+    {
+        "question": "What is located next to the chairs on the right?",
+        "answer": "Plant",
+        "category": "spatial understanding",
+        "question_id": "de3b105c-e3d3-41a3-b062-3cfefa7aa79a",
+        "episode_history": "000111"
+    },
+    {
+        "question": "Are the seats empty?",
+        "answer": "Yes",
+        "category": "object state recognition",
+        "question_id": "f44e509f-b62b-4cfc-838d-9c5a42ec818b",
+        "episode_history": "000000"
+    },
+    {
+        "question": "What is the color of the plant?",
+        "answer": "Green",
+        "category": "attribute recognition",
+        "question_id": "8b0790f3-5c93-4255-86d5-34ed5a46728d",
+        "episode_history": "000010"
+    },
+    {
+        "question": "Are those American flags?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "4904f2a6-f56d-4a12-aa5f-f85ea1417cf5",
+        "episode_history": "000006"
+    },
+    {
+        "question": "What kind of door is present?",
+        "answer": "Glass door",
+        "category": "object recognition",
+        "question_id": "eba267aa-b7d5-4d83-8111-af743722854a",
+        "episode_history": "000316"
+    },
+    {
+        "question": "What is the color of the ceiling?",
+        "answer": "White",
+        "category": "attribute recognition",
+        "question_id": "d347c709-b400-47c6-bd89-092f2ec6baf5",
+        "episode_history": "000346"
+    },
+    {
+        "question": "How many benches do you see in the hall?",
+        "answer": "1",
+        "category": "object recognition",
+        "question_id": "5a54e429-d60d-42d9-bcd8-bc57f390622b",
+        "episode_history": "000420"
+    },
+    {
+        "question": "What is the style of the waiting area seating?",
+        "answer": "Modern",
+        "category": "attribute recognition",
+        "question_id": "181f24c0-c2ab-4c37-931b-ca82709b2fdd",
+        "episode_history": "000000"
+    },
+    {
+        "question": "What color is the water machine?",
+        "answer": "Black",
+        "category": "attribute recognition",
+        "question_id": "f086e60e-04af-48f8-84b1-735c5003b7e1",
+        "episode_history": "000003"
+    },
+    {
+        "question": "Is there a door to enter into the building?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "5272c5cd-e9d4-4a4f-9501-ebe924f10219",
+        "episode_history": "000630"
+    },
+    {
+        "question": "What type of plant is near the seating?",
+        "answer": "Bamboo",
+        "category": "object recognition",
+        "question_id": "e5a21790-7b34-42a3-b7e8-6d7b1025ac59",
+        "episode_history": "000720"
+    },
+    {
+        "question": "What kind of entryway is this?",
+        "answer": "Office entryway",
+        "category": "attribute recognition",
+        "question_id": "e16aeadd-600e-438b-9413-9b03847ba44d",
+        "episode_history": "000811"
+    },
+    {
+        "question": "Where are there flags in the hall?",
+        "answer": "On the left",
+        "category": "spatial understanding",
+        "question_id": "a41db0e8-58f8-4daa-ab32-3ac0f3f94715",
+        "episode_history": "000833"
+    },
+    {
+        "question": "What color is the visitors sign hanging from the ceiling?",
+        "answer": "White",
+        "category": "attribute recognition",
+        "question_id": "3ecc2915-0495-4677-999f-7ebddcc03b4f",
+        "episode_history": "000000"
+    },
+    {
+        "question": "What is the main source of artificial light in this corridor?",
+        "answer": "Ceiling lights",
+        "category": "object recognition",
+        "question_id": "01b0241e-7d96-479c-a679-b4c38cad1863",
+        "episode_history": "000000"
+    },
+    {
+        "question": "Are the chairs by the plant facing the water dispenser or the wall?",
+        "answer": "Facing the wall",
+        "category": "spatial understanding",
+        "question_id": "1bf9f9d6-993c-4a4e-a265-ce2833bf8f83",
+        "episode_history": "000000"
+    },
+    {
+        "question": "Where is the lamp relative to the cubicle?",
+        "answer": "On top of the cubicle",
+        "category": "spatial understanding",
+        "question_id": "8b952a65-576b-4216-9c15-f181b72c9e83",
+        "episode_history": "000014"
+    },
+    {
+        "question": "What type of room is it?",
+        "answer": "An office",
+        "category": "object recognition",
+        "question_id": "a8aa7173-0359-45c4-9a61-c3ebe070e348",
+        "episode_history": "000833"
+    },
+    {
+        "question": "How are the ceilings lit up?",
+        "answer": "With rectangular panels.",
+        "category": "attribute recognition",
+        "question_id": "167a8f9c-08e4-463a-980d-5d1538335e86",
+        "episode_history": "000022"
+    },
+    {
+        "question": "What's the material of the walls?",
+        "answer": "They're made of drywall",
+        "category": "attribute recognition",
+        "question_id": "786268eb-88a2-4c41-9388-b8098dcc4409",
+        "episode_history": "000023"
+    },
+    {
+        "question": "Are there more light fixtures or chairs in the room?",
+        "answer": "Light fixtures",
+        "category": "object recognition",
+        "question_id": "0ec3b8dd-0e8a-4d0c-a6e1-aadc80364716",
+        "episode_history": "000024"
+    },
+    {
+        "question": "Are the offices clean",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "48c7019e-2870-4112-8b5e-e79cbfc7b8f7",
+        "episode_history": "000025"
+    },
+    {
+        "question": "What's the condition of the plant?",
+        "answer": "Healthy",
+        "category": "attribute recognition",
+        "question_id": "260e61c9-223d-4119-a060-ee0cdbd83049",
+        "episode_history": "000029"
+    },
+    {
+        "question": "Is the floor smooth?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "618c8bc1-b0a9-4fd5-8d99-3eed32f28ef9",
+        "episode_history": "000036"
+    },
+    {
+        "question": "Do you see any books in the room?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "8fda6772-0537-475c-a3ce-4376d1eb52aa",
+        "episode_history": "000839"
+    },
+    {
+        "question": "What is the name on the sign overhead?",
+        "answer": "VISITORS",
+        "category": "object recognition",
+        "question_id": "763b742e-6628-455e-973f-72a6c2b66d9e",
+        "episode_history": "000058"
+    },
+    {
+        "question": "Are there any benches?",
+        "answer": "Yes.",
+        "category": "object recognition",
+        "question_id": "c3451717-df9c-4025-b4e5-f3c2a426f30a",
+        "episode_history": "000062"
+    },
+    {
+        "question": "Is the hallway long?",
+        "answer": "Yes",
+        "category": "spatial understanding",
+        "question_id": "0cdfa020-be4f-4eea-bd3f-e9f2d849ab06",
+        "episode_history": "000068"
+    },
+    {
+        "question": "Can I exit the room?",
+        "answer": "Yes",
+        "category": "spatial understanding",
+        "question_id": "3e20e78d-d8a4-4d8d-905d-fc7008f618df",
+        "episode_history": "000070"
+    },
+    {
+        "question": "What is the color of the planter?",
+        "answer": "Black",
+        "category": "attribute recognition",
+        "question_id": "f35d8758-013b-4dd6-b754-b5606b75608c",
+        "episode_history": "002002"
+    },
+    {
+        "question": "How many potted plants are visible near the entrance?",
+        "answer": "3",
+        "category": "object recognition",
+        "question_id": "0bcce192-5226-45f1-a6bb-87372f7bfff2",
+        "episode_history": "002003"
+    },
+    {
+        "question": "To what side are the potted plants from the entrance?",
+        "answer": "To the left",
+        "category": "spatial understanding",
+        "question_id": "f9c45ffa-cebc-4f43-adc8-58238d75a62e",
+        "episode_history": "002005"
+    },
+    {
+        "question": "What does the black object to the right side look like?",
+        "answer": "A framed window",
+        "category": "object recognition",
+        "question_id": "4c63449c-785b-4cc7-8901-472dedcbad1d",
+        "episode_history": "002006"
+    },
+    {
+        "question": "What is the color of the frame of the doors?",
+        "answer": "Black",
+        "category": "attribute recognition",
+        "question_id": "6236f925-9ac0-46ff-bf75-0e144f36ba07",
+        "episode_history": "002007"
+    },
+    {
+        "question": "What kind of window is to the right side?",
+        "answer": "Windows with blinds",
+        "category": "object recognition",
+        "question_id": "f6a8657c-c572-4a78-8b2f-4521d469134a",
+        "episode_history": "002009"
+    },
+    {
+        "question": "What can visitors do before entering?",
+        "answer": "Report to office",
+        "category": "attribute recognition",
+        "question_id": "0dad15f9-d7bb-4d5b-b42a-5cda82a87aec",
+        "episode_history": "002010"
+    },
+    {
+        "question": "What is the pattern of the floor?",
+        "answer": "Checkerboard",
+        "category": "attribute recognition",
+        "question_id": "1d5a1c34-68e1-4035-9827-abbfa52a9846",
+        "episode_history": "002012"
+    },
+    {
+        "question": "What is next to the plants?",
+        "answer": "Wall",
+        "category": "spatial understanding",
+        "question_id": "095927f1-ce25-45a9-a1b6-30a8eca8e467",
+        "episode_history": "002015"
+    },
+    {
+        "question": "Is the hallway well-lit?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "0802679d-3879-4e07-8db8-0a6f0b9c75e6",
+        "episode_history": "002016"
+    },
+    {
+        "question": "Where is the trash can?",
+        "answer": "Between plants and window.",
+        "category": "spatial understanding",
+        "question_id": "29f822c8-3d2a-4591-b594-77597fd65e85",
+        "episode_history": "002018"
+    },
+    {
+        "question": "What is there to the right end of the hallway?",
+        "answer": "A cupboard",
+        "category": "object recognition",
+        "question_id": "70695f23-1c9c-48be-bc42-0079ea8229c6",
+        "episode_history": "002019"
+    },
+    {
+        "question": "What color is the cupboard",
+        "answer": "Grey and White",
+        "category": "attribute recognition",
+        "question_id": "a5264368-f628-4bbb-a095-7304164b901f",
+        "episode_history": "002020"
+    },
+    {
+        "question": "What is the room on the right?",
+        "answer": "Office",
+        "category": "object recognition",
+        "question_id": "8c7092d6-6292-4252-acba-67b666bbe232",
+        "episode_history": "002021"
+    },
+    {
+        "question": "What is the wall color behind the plants?",
+        "answer": "White",
+        "category": "attribute recognition",
+        "question_id": "2a47f11c-b73f-453a-8efd-7dfb33bec6c5",
+        "episode_history": "002022"
+    },
+    {
+        "question": "What's the color of exit signs?",
+        "answer": "Green",
+        "category": "attribute recognition",
+        "question_id": "9710d061-c665-4456-b319-98d4c291ed52",
+        "episode_history": "002023"
+    },
+    {
+        "question": "Is the room spacious?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "d257d9e2-1af2-42f9-aea9-1a45f979eebb",
+        "episode_history": "002024"
+    },
+    {
+        "question": "Are there any exit signs?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "a32e9ed7-dfb5-4ebf-b942-187eaf68a04b",
+        "episode_history": "002025"
+    },
+    {
+        "question": "What is above the main entrance doors?",
+        "answer": "Sign that says visitors",
+        "category": "object recognition",
+        "question_id": "c227d6f9-337d-4fe6-b1f9-177161178328",
+        "episode_history": "002026"
+    },
+    {
+        "question": "What texture does the floor have on the right?",
+        "answer": "Square tiles",
+        "category": "attribute recognition",
+        "question_id": "1130ba1c-721d-4394-91b1-98fda08b86be",
+        "episode_history": "002027"
+    },
+    {
+        "question": "How many doors have a green exit sign?",
+        "answer": "2",
+        "category": "object recognition",
+        "question_id": "9b83bb4a-0860-4af6-9f3c-e7553698e273",
+        "episode_history": "002028"
+    },
+    {
+        "question": "What is to the right of the second doors",
+        "answer": "Storage",
+        "category": "object recognition",
+        "question_id": "c686fa8e-87ae-4f88-ac0f-efc9777c1535",
+        "episode_history": "002030"
+    },
+    {
+        "question": "What is the color of the blinds in the office?",
+        "answer": "Dark gray",
+        "category": "attribute recognition",
+        "question_id": "40e1d6b7-de8e-44a5-b893-d79f0e87d99f",
+        "episode_history": "002032"
+    },
+    {
+        "question": "Is there a clear path toward the office, according to the image?",
+        "answer": "Yes",
+        "category": "spatial understanding",
+        "question_id": "88106d19-79be-4021-ad07-fe4016148a7f",
+        "episode_history": "002035"
+    },
+    {
+        "question": "Are the doors reflective?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "b22d06ea-8c5e-4929-b330-e57a3b30117c",
+        "episode_history": "002038"
+    },
+    {
+        "question": "Is the exit signage at the top of the doors well-lit?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "0da27928-06ad-4c7e-89f0-b3464ca70db8",
+        "episode_history": "002040"
+    },
+    {
+        "question": "What is the shape of the tile on the right side?",
+        "answer": "Square",
+        "category": "attribute recognition",
+        "question_id": "18ebc7ef-094d-4e82-b1f2-9b4b841db744",
+        "episode_history": "002045"
+    },
+    {
+        "question": "Is the exit sign green or red?",
+        "answer": "Green",
+        "category": "attribute recognition",
+        "question_id": "c4a8c688-c7c9-45fb-aefb-befbb8539720",
+        "episode_history": "002047"
+    },
+    {
+        "question": "Is there more plants on the left or right side?",
+        "answer": "Left",
+        "category": "spatial understanding",
+        "question_id": "5766c07a-8590-4fc9-9815-328242825114",
+        "episode_history": "002050"
+    },
+    {
+        "question": "What material are the doors framed in?",
+        "answer": "Black metal",
+        "category": "attribute recognition",
+        "question_id": "0b6be207-6db0-4f40-b196-a4338b4e2fa7",
+        "episode_history": "002053"
+    },
+    {
+        "question": "How would you describe the color of the carpet in the office",
+        "answer": "Grey",
+        "category": "attribute recognition",
+        "question_id": "73ed40d3-d1ce-47e6-9acf-68e76b90cf4f",
+        "episode_history": "002056"
+    },
+    {
+        "question": "How many doors do you have to go through to exit the building in this photo?",
+        "answer": "2 sets of doors",
+        "category": "object recognition",
+        "question_id": "a5919644-978c-411b-b9db-9cc86c078237",
+        "episode_history": "002057"
+    },
+    {
+        "question": "Are there a lot of people?",
+        "answer": "No",
+        "category": "attribute recognition",
+        "question_id": "cbbb09f1-370b-4538-a219-43f20c7502e1",
+        "episode_history": "002062"
+    },
+    {
+        "question": "What is on the windows?",
+        "answer": "Blinds",
+        "category": "object recognition",
+        "question_id": "ad50ece1-4909-485f-9517-1e5f9145fb8f",
+        "episode_history": "002064"
+    },
+    {
+        "question": "Can I see through the windows?",
+        "answer": "Yes but through blinds",
+        "category": "attribute recognition",
+        "question_id": "a5abf041-d684-430d-9729-bc645bc3921a",
+        "episode_history": "002066"
+    },
+    {
+        "question": "Are there any doors that are not transparent?",
+        "answer": "No",
+        "category": "attribute recognition",
+        "question_id": "e6baaf29-75d4-47c9-b878-fbc249466387",
+        "episode_history": "002068"
+    },
+    {
+        "question": "Are there many plants?",
+        "answer": "No",
+        "category": "attribute recognition",
+        "question_id": "0a2df8c5-b188-4851-bede-bb4c462c132f",
+        "episode_history": "002070"
+    },
+    {
+        "question": "What shape are the main doors?",
+        "answer": "Rectangle",
+        "category": "attribute recognition",
+        "question_id": "1e97ec9c-38d4-4148-98df-5bd1b47bf97c",
+        "episode_history": "002073"
+    },
+    {
+        "question": "Is there a cabinet with books?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "40bfdaa8-f694-4295-aa99-9922663cc500",
+        "episode_history": "002076"
+    },
+    {
+        "question": "Are there other rooms that are visible through the windows?",
+        "answer": "Yes",
+        "category": "spatial understanding",
+        "question_id": "98fedfb0-8ee2-4123-a5f0-30e08da8c9c2",
+        "episode_history": "002077"
+    },
+    {
+        "question": "What color is the ceiling?",
+        "answer": "White",
+        "category": "attribute recognition",
+        "question_id": "6bf8e552-a8f7-4407-8ca6-59cd16477176",
+        "episode_history": "002078"
+    },
+    {
+        "question": "Where should visitors look upon entry?",
+        "answer": "At the sign hanging from the ceiling",
+        "category": "spatial understanding",
+        "question_id": "0df36204-f0bd-438b-8512-b16a10102ca8",
+        "episode_history": "002079"
+    },
+    {
+        "question": "Is there a computer on the desk in the image?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "adfc1e58-9963-4a5d-b7d3-a2cb48511ea1",
+        "episode_history": "003005"
+    },
+    {
+        "question": "Are there any shelves?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "de254ede-5c72-4d36-8055-bf81c96f7700",
+        "episode_history": "003008"
+    },
+    {
+        "question": "Is there a desk lamp on any of the desks?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "41bc8aa8-5b1d-4c20-9a9e-b793e11a93d3",
+        "episode_history": "003023"
+    },
+    {
+        "question": "What is the color of the storage cabinet doors?",
+        "answer": "Grey",
+        "category": "attribute recognition",
+        "question_id": "24dbc31e-86d9-45e9-b9bd-908355b8f72a",
+        "episode_history": "003025"
+    },
+    {
+        "question": "What is on the desks?",
+        "answer": "Computer and papers",
+        "category": "object recognition",
+        "question_id": "4bed4574-0a62-43a1-88d1-059e8960d44e",
+        "episode_history": "003026"
+    },
+    {
+        "question": "Are the desks clean?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "4c85b689-9adb-4a7c-90a5-359a6306c491",
+        "episode_history": "003028"
+    },
+    {
+        "question": "What material is the top of the desk made of?",
+        "answer": "Wood",
+        "category": "attribute recognition",
+        "question_id": "4c74f54a-7d3e-4e1e-aa50-1cddfcd0e3ed",
+        "episode_history": "003036"
+    },
+    {
+        "question": "Are the ceilings tall?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "bb8dfa18-d236-4d21-867c-478ea212f3fb",
+        "episode_history": "003047"
+    },
+    {
+        "question": "Are there two or more computer monitors on each desk?",
+        "answer": "No",
+        "category": "object state recognition",
+        "question_id": "cc7ad4b9-f4b9-44a5-8ec9-997b277d5651",
+        "episode_history": "003054"
+    },
+    {
+        "question": "Where are the tables placed?",
+        "answer": "In the centre",
+        "category": "spatial understanding",
+        "question_id": "750cdcd0-6457-4b07-a405-8a6d59ee22ad",
+        "episode_history": "003060"
+    },
+    {
+        "question": "Does this look like a cozy space?",
+        "answer": "No",
+        "category": "attribute recognition",
+        "question_id": "fe4859c8-15dd-4138-88ce-b016822aff58",
+        "episode_history": "003065"
+    },
+    {
+        "question": "Are the desks clear or cluttered?",
+        "answer": "Clear",
+        "category": "object state recognition",
+        "question_id": "731402d3-4cda-4e2b-849e-ff9e9ac6b49f",
+        "episode_history": "003066"
+    },
+    {
+        "question": "Do the monitors have a frame?",
+        "answer": "Yes",
+        "category": "object state recognition",
+        "question_id": "3626f51f-d36f-4bb4-9dee-1c58e40d0579",
+        "episode_history": "003077"
+    },
+    {
+        "question": "Does this seem like a modern workspace?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "81dafaa5-1ded-4974-8629-7edef0d8c814",
+        "episode_history": "003085"
+    },
+    {
+        "question": "Is the roof arched or flat?",
+        "answer": "Flat",
+        "category": "attribute recognition",
+        "question_id": "42e9ba63-d7e8-4de7-b765-071318f5699e",
+        "episode_history": "003078"
+    },
+    {
+        "question": "Do I need to report to the office for visitor when i go in?",
+        "answer": "Yes",
+        "category": "spatial understanding",
+        "question_id": "31c796e0-2667-4b74-aee6-f86a01ee4517",
+        "episode_history": "004438"
+    },
+    {
+        "question": "Are there any wall mounted lights?",
+        "answer": "No",
+        "category": "object recognition",
+        "question_id": "e0a4039a-1db8-4ebb-b8e2-4625e55a901f",
+        "episode_history": "003747"
+    },
+    {
+        "question": "What kind of objects are in the middle of the work space?",
+        "answer": "Work cubicles",
+        "category": "object recognition",
+        "question_id": "1daf44ef-1b1b-487a-a45f-1adcd63721cd",
+        "episode_history": "003150"
+    },
+    {
+        "question": "What are the partitions made of?",
+        "answer": "Wood",
+        "category": "attribute recognition",
+        "question_id": "3d000a2a-b15a-4600-ae0c-79d4c29e4882",
+        "episode_history": "003012"
+    },
+    {
+        "question": "Is there any other furniture in the room other than the workstations?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "90e809f5-3d3b-4c91-88fb-6ee74fc9df9b",
+        "episode_history": "003186"
+    },
+    {
+        "question": "What color is the trim of the cubicles?",
+        "answer": "Black",
+        "category": "attribute recognition",
+        "question_id": "d9204596-4769-4f09-ab5a-6985b9ee2609",
+        "episode_history": "003552"
+    },
+    {
+        "question": "Are the partitions taller than a standing person?",
+        "answer": "No",
+        "category": "spatial understanding",
+        "question_id": "53133ad2-51aa-40e7-b8dc-32f8bb0aa3e2",
+        "episode_history": "003030"
+    },
+    {
+        "question": "What is the color of exit sign?",
+        "answer": "Red",
+        "category": "attribute recognition",
+        "question_id": "5928e44c-f071-42cd-b85d-fcd3876c85c2",
+        "episode_history": "003178"
+    },
+    {
+        "question": "Are the chairs in the conference room made from wood?",
+        "answer": "No",
+        "category": "attribute recognition",
+        "question_id": "43371b91-7480-4893-968b-3f7c04d432f0",
+        "episode_history": "003641"
+    },
+    {
+        "question": "Is there a power outlet visible on the wall?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "f49c3345-66bb-4719-a7ed-2ef1deb8f60a",
+        "episode_history": "003752"
+    },
+    {
+        "question": "What is the color of the floor?",
+        "answer": "Green and white",
+        "category": "attribute recognition",
+        "question_id": "e35baa70-5c75-4129-b82e-9758d8279511",
+        "episode_history": "003801"
+    },
+    {
+        "question": "Is there a fire sprinkler system in the room?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "7145a8ea-4a0c-480d-9445-731b18ba9a5e",
+        "episode_history": "003802"
+    },
+    {
+        "question": "Where is the plant?",
+        "answer": "Next to water dispenser",
+        "category": "spatial understanding",
+        "question_id": "d06ff710-5e58-4792-9aa7-55fd8cee8652",
+        "episode_history": "003804"
+    },
+    {
+        "question": "Where is the water dispenser?",
+        "answer": "On the right side of the room.",
+        "category": "spatial understanding",
+        "question_id": "ddb572fa-5203-4a49-9219-868711fa37c7",
+        "episode_history": "003811"
+    },
+    {
+        "question": "Where is the bench located?",
+        "answer": "Next to the wall and trashcan",
+        "category": "spatial understanding",
+        "question_id": "a7ab9026-2965-4e73-aadc-db228de602ce",
+        "episode_history": "003815"
+    },
+    {
+        "question": "What's the color of the walls?",
+        "answer": "Blue",
+        "category": "attribute recognition",
+        "question_id": "91513c3e-8269-4648-81e2-f4ce3a207f27",
+        "episode_history": "003816"
+    },
+    {
+        "question": "How many people are in the room?",
+        "answer": "Zero",
+        "category": "object recognition",
+        "question_id": "b565a40c-d86d-4886-8ff2-79c5a805de97",
+        "episode_history": "003818"
+    },
+    {
+        "question": "Is there an ashtray near the bench?",
+        "answer": "No, a trashcan",
+        "category": "spatial understanding",
+        "question_id": "9d0c542d-bdd6-4710-bc7c-708057f1274f",
+        "episode_history": "003829"
+    },
+    {
+        "question": "Is there a chair next to the water dispenser?",
+        "answer": "No, there is a sofa.",
+        "category": "spatial understanding",
+        "question_id": "faab5031-56dd-4389-98c9-ad41546b8a2e",
+        "episode_history": "003832"
+    },
+    {
+        "question": "What is the purpose of the window blinds?",
+        "answer": "To filter light",
+        "category": "attribute recognition",
+        "question_id": "5c837064-419a-416a-bfa9-5dfafc27fc83",
+        "episode_history": "003853"
+    },
+    {
+        "question": "What does the green and white pattern on the floor look like?",
+        "answer": "Checkered",
+        "category": "attribute recognition",
+        "question_id": "d6d5cb4d-0120-4bf8-9bd7-4fd3a10ecbe6",
+        "episode_history": "003859"
+    },
+    {
+        "question": "Is the garbage can metal?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "79b69523-67eb-4f45-bb15-cbd1aba74fa0",
+        "episode_history": "003865"
+    },
+    {
+        "question": "Are there any chairs with arms?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "6bd2e002-1264-49c5-9190-ec96c369db89",
+        "episode_history": "003868"
+    },
+    {
+        "question": "Is there a vending machine in the room?",
+        "answer": "No",
+        "category": "object recognition",
+        "question_id": "ca7b6dde-8a0f-422d-b4b9-e27e0536b76a",
+        "episode_history": "003870"
+    },
+    {
+        "question": "What are the main colours of the hallway?",
+        "answer": "Blue, white, and green",
+        "category": "attribute recognition",
+        "question_id": "2a2399bc-e921-408a-9cdd-ecf8338a977a",
+        "episode_history": "003860"
+    },
+    {
+        "question": "Is the plant closer to the door or to the windows?",
+        "answer": "The door",
+        "category": "spatial understanding",
+        "question_id": "147f0a6b-65e4-4c66-9c5f-dbad7b85f1d7",
+        "episode_history": "003866"
+    },
+    {
+        "question": "Are the lines in the ceiling horizontal?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "e26c78ff-6fef-4965-ab1b-43b80c67d3fe",
+        "episode_history": "003869"
+    },
+    {
+        "question": "How many windows are in the room?",
+        "answer": "More than 1",
+        "category": "object recognition",
+        "question_id": "455da706-e8ce-45e2-ac28-f11382484d53",
+        "episode_history": "003870"
+    },
+    {
+        "question": "How many legs does the bench have?",
+        "answer": "4",
+        "category": "object recognition",
+        "question_id": "e273e635-0c9c-4c7c-b553-d973361e4ad3",
+        "episode_history": "003873"
+    },
+    {
+        "question": "Is the wall closest to the camera colored white?",
+        "answer": "No",
+        "category": "attribute recognition",
+        "question_id": "3b033e98-a85c-42e7-a8a1-5c7270335ebe",
+        "episode_history": "003874"
+    },
+    {
+        "question": "What side of the hall is the seating?",
+        "answer": "To the left.",
+        "category": "spatial understanding",
+        "question_id": "0e098481-3be5-4041-b5e2-a0b34eceb295",
+        "episode_history": "003875"
+    },
+    {
+        "question": "What is beyond the open doorway?",
+        "answer": "Office space",
+        "category": "spatial understanding",
+        "question_id": "faa8d991-5239-4f2d-9f0a-ebaa61acf29f",
+        "episode_history": "003980"
+    },
+    {
+        "question": "Are all of the blinds the same height?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "a56ae5ac-d393-4851-abec-fcf64c239a74",
+        "episode_history": "004051"
+    },
+    {
+        "question": "Are the windows big or small?",
+        "answer": "Big",
+        "category": "attribute recognition",
+        "question_id": "2eaaa2b7-11b2-4cf2-973e-f839aa47aa7b",
+        "episode_history": "003909"
+    },
+    {
+        "question": "What is the function of the standing gray item?",
+        "answer": "Trash",
+        "category": "object recognition",
+        "question_id": "79306e3a-fb70-4167-af31-68d56a3476a1",
+        "episode_history": "003840"
+    },
+    {
+        "question": "Is the waiting space organized?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "d2d5bb01-52f8-401d-a127-22f4c17e5666",
+        "episode_history": "004111"
+    },
+    {
+        "question": "Is there a clear path for walking in the room?",
+        "answer": "Yes",
+        "category": "spatial understanding",
+        "question_id": "6519bda2-dc54-460c-a08f-cc90d9c73960",
+        "episode_history": "004159"
+    },
+    {
+        "question": "Is this room carpeted?",
+        "answer": "No",
+        "category": "attribute recognition",
+        "question_id": "3f1ac246-fd8d-4d42-a3ee-3cabe0dc1ded",
+        "episode_history": "003935"
+    },
+    {
+        "question": "Is the floor patterned?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "011acd2e-0d56-4318-ade0-28f65c4948a2",
+        "episode_history": "003970"
+    },
+    {
+        "question": "Is the lighting warm or cool?",
+        "answer": "Cool",
+        "category": "attribute recognition",
+        "question_id": "6649a1c1-9d5c-4302-a044-5ef8db28f93f",
+        "episode_history": "003955"
+    },
+    {
+        "question": "Is this an indoor or outdoor space?",
+        "answer": "Indoor",
+        "category": "spatial understanding",
+        "question_id": "6bb90fc8-f85f-46db-b6cc-e77e30f8dff1",
+        "episode_history": "004061"
+    },
+    {
+        "question": "Is the floor shiny or matte?",
+        "answer": "Matte",
+        "category": "attribute recognition",
+        "question_id": "227ab277-5fbf-40de-8e93-eb52011b5dce",
+        "episode_history": "004156"
+    },
+    {
+        "question": "Is the sign clean and in good condition?",
+        "answer": "Yes",
+        "category": "attribute recognition",
+        "question_id": "636b732c-3199-4e40-8682-bc9fdfc77744",
+        "episode_history": "004007"
+    },
+    {
+        "question": "What are the file cabinets' color?",
+        "answer": "Gray",
+        "category": "attribute recognition",
+        "question_id": "f672db25-2f84-49eb-bdd0-1aa1ece0e07e",
+        "episode_history": "004248"
+    },
+    {
+        "question": "How many chairs are by the waiting area?",
+        "answer": "2",
+        "category": "object recognition",
+        "question_id": "c2ea6ec1-d164-4674-a5b1-5c9ea895bef2",
+        "episode_history": "004835"
+    },
+    {
+        "question": "Is there a white board in the room?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "564bd42a-2ec5-4967-9204-45e712381b17",
+        "episode_history": "004697"
+    },
+    {
+        "question": "What objects are on the shelves on the left wall?",
+        "answer": "Boxes",
+        "category": "object recognition",
+        "question_id": "56b50830-9f9e-4a5c-8a30-4f66875405da",
+        "episode_history": "005015"
+    },
+    {
+        "question": "What is the color of the flooring inside the door?",
+        "answer": "Green and white",
+        "category": "attribute recognition",
+        "question_id": "2094fa59-9139-499b-a317-6077f107c5d8",
+        "episode_history": "004313"
+    },
+    {
+        "question": "How many fire sprinklers are there?",
+        "answer": "3",
+        "category": "object recognition",
+        "question_id": "f01823c4-1503-4993-a6ef-7dfc2bf79c0c",
+        "episode_history": "004421"
+    },
+    {
+        "question": "What color is the bottom half of the column?",
+        "answer": "Green",
+        "category": "attribute recognition",
+        "question_id": "336953ee-0661-4113-8fea-203c2e274940",
+        "episode_history": "005462"
+    },
+    {
+        "question": "Is the door open or closed?",
+        "answer": "Open",
+        "category": "object recognition",
+        "question_id": "bce14b60-3ecb-43f6-9af5-f9dd013fd8e0",
+        "episode_history": "005872"
+    },
+    {
+        "question": "Is the whiteboard to the left or right of the chairs?",
+        "answer": "Left",
+        "category": "spatial understanding",
+        "question_id": "c1654d14-77bb-410f-8198-578178d78ff2",
+        "episode_history": "004248"
+    },
+    {
+        "question": "Is the fan located on the right on top of the desk or below?",
+        "answer": "On top",
+        "category": "spatial understanding",
+        "question_id": "03c780ad-2e83-4b36-b4a0-015d8fcbb6c4",
+        "episode_history": "005015"
+    },
+    {
+        "question": "What color is the office pack sign on the right side of the image?",
+        "answer": "White",
+        "category": "attribute recognition",
+        "question_id": "9533fd71-dad9-4d0c-a082-76c147f5a035",
+        "episode_history": "004579"
+    },
+    {
+        "question": "What type of furniture is near the right wall?",
+        "answer": "Bench",
+        "category": "object recognition",
+        "question_id": "dc4299cb-5dbf-43fa-a4a2-f56fcf7f5e36",
+        "episode_history": "004771"
+    },
+    {
+        "question": "Where is the chair relative to the window?",
+        "answer": "Beside the window",
+        "category": "spatial understanding",
+        "question_id": "2653d01e-725c-4737-959f-03c22ebcb458",
+        "episode_history": "005872"
+    },
+    {
+        "question": "What is visible through the set of doors in the background?",
+        "answer": "Metal bars or mesh",
+        "category": "object recognition",
+        "question_id": "34006dc7-da01-4457-a329-bdcf6be4eb4c",
+        "episode_history": "005462"
+    },
+    {
+        "question": "What is located in front of the right desk?",
+        "answer": "Boxes",
+        "category": "spatial understanding",
+        "question_id": "a5034533-648e-48a9-8784-b44e7dd0c7e9",
+        "episode_history": "005015"
+    },
+    {
+        "question": "How many ceiling lights are there?",
+        "answer": "1",
+        "category": "object recognition",
+        "question_id": "1ce56fb1-031b-4fb2-b9a0-e7013f515112",
+        "episode_history": "004771"
+    },
+    {
+        "question": "What is on the right wall?",
+        "answer": "A sign",
+        "category": "object recognition",
+        "question_id": "64d16d35-d41e-4558-8041-936f3edaafd7",
+        "episode_history": "004697"
+    },
+    {
+        "question": "What color are the frames of the glass doors?",
+        "answer": "Black",
+        "category": "attribute recognition",
+        "question_id": "56ac83c8-fd4e-48b2-878a-6396c3014dce",
+        "episode_history": "005872"
+    },
+    {
+        "question": "What color are the conference chairs?",
+        "answer": "Grey",
+        "category": "attribute recognition",
+        "question_id": "f30de190-779a-4bc3-95a4-4ba8c686798a",
+        "episode_history": "004248"
+    },
+    {
+        "question": "What kind of lighting is used in the room?",
+        "answer": "Fluorescent lights",
+        "category": "object recognition",
+        "question_id": "321696e9-788f-44dd-be1e-76085317042f",
+        "episode_history": "005015"
+    },
+    {
+        "question": "What's in the corner next to the glass?",
+        "answer": "A plant",
+        "category": "object recognition",
+        "question_id": "3b504078-dab1-4a38-874d-39f87159d797",
+        "episode_history": "004771"
+    },
+    {
+        "question": "Is the door to the right open or closed?",
+        "answer": "Open",
+        "category": "spatial understanding",
+        "question_id": "5f7138f8-a24d-4c7d-b074-6c00ffb067b3",
+        "episode_history": "005462"
+    },
+    {
+        "question": "How many windows are there?",
+        "answer": "2",
+        "category": "object recognition",
+        "question_id": "3581bcf9-c2b7-435a-93a3-55ad01de851c",
+        "episode_history": "004313"
+    },
+    {
+        "question": "What is to the left of the chair?",
+        "answer": "Water dispenser",
+        "category": "spatial understanding",
+        "question_id": "73913c5e-e2a8-4e31-bd3b-c764655950ad",
+        "episode_history": "004421"
+    },
+    {
+        "question": "What is the color of the chair next to the desk on the left?",
+        "answer": "Grey",
+        "category": "attribute recognition",
+        "question_id": "0991f0ce-b79c-4b23-a2e0-3905f37afe08",
+        "episode_history": "005015"
+    },
+    {
+        "question": "Is the bench in front of the window on the right side of the frame closer to the left or right side of the window?",
+        "answer": "Right",
+        "category": "spatial understanding",
+        "question_id": "22419a94-d21a-4188-a47e-a2055d0d68be",
+        "episode_history": "004771"
+    },
+    {
+        "question": "Is the wall to the left of the open door completely white?",
+        "answer": "Yes",
+        "category": "spatial understanding",
+        "question_id": "ed8168a5-12a3-4399-afc8-741dea4c6a3a",
+        "episode_history": "005462"
+    },
+    {
+        "question": "What direction is the water cooler relative to the doorway?",
+        "answer": "Straight ahead",
+        "category": "spatial understanding",
+        "question_id": "600566ec-36e7-4206-a86c-10b40d009e18",
+        "episode_history": "004313"
+    },
+    {
+        "question": "Where are the file cabinets positioned?",
+        "answer": "Against the wall",
+        "category": "spatial understanding",
+        "question_id": "4f1e3138-f38c-41d1-916f-79210c12f6c8",
+        "episode_history": "004248"
+    },
+    {
+        "question": "Is the chair to the left or right of the water cooler?",
+        "answer": "Right",
+        "category": "spatial understanding",
+        "question_id": "475345ff-ed29-4f08-a138-df06a1cf23e9",
+        "episode_history": "004421"
+    },
+    {
+        "question": "What is the object to the left of the open door?",
+        "answer": "A black cube",
+        "category": "object recognition",
+        "question_id": "fa51a40c-01ed-493d-aec3-d0634fbe37c9",
+        "episode_history": "004771"
+    },
+    {
+        "question": "Are the blinds open or closed?",
+        "answer": "Partially closed",
+        "category": "object state recognition",
+        "question_id": "5ae3e681-73b0-46ef-ac08-b4019c2c03e8",
+        "episode_history": "004697"
+    },
+    {
+        "question": "What is the color of the chair near the desk on the left?",
+        "answer": "Grey",
+        "category": "attribute recognition",
+        "question_id": "e8885661-ec34-4d0b-8328-002a547e2e8e",
+        "episode_history": "005015"
+    },
+    {
+        "question": "What is to the right of the door?",
+        "answer": "A window",
+        "category": "spatial understanding",
+        "question_id": "dd27aeab-0c87-480a-b0a1-78df3df37818",
+        "episode_history": "004313"
+    },
+    {
+        "question": "What is to the right of the whiteboard?",
+        "answer": "A cabinet",
+        "category": "spatial understanding",
+        "question_id": "a9db1731-a067-4f9b-9293-299612796a7c",
+        "episode_history": "004248"
+    },
+    {
+        "question": "What is the structure made of that separates the rooms?",
+        "answer": "Glass",
+        "category": "object recognition",
+        "question_id": "7d149750-f9c6-4ea0-8287-dd3bbeb24511",
+        "episode_history": "005872"
+    },
+    {
+        "question": "What color are the squares on the floor?",
+        "answer": "Green and white",
+        "category": "attribute recognition",
+        "question_id": "baad52c2-be1d-41a1-8cc5-d0f2bdc541a2",
+        "episode_history": "005462"
+    },
+    {
+        "question": "What color are the window blinds?",
+        "answer": "Gray",
+        "category": "attribute recognition",
+        "question_id": "b1844559-9c6d-4c03-b21a-10853df3639f",
+        "episode_history": "004421"
+    },
+    {
+        "question": "Are the chairs arranged in a pattern?",
+        "answer": "No",
+        "category": "spatial understanding",
+        "question_id": "3ea0d73e-bf63-46b9-9d55-e560a6907417",
+        "episode_history": "005015"
+    },
+    {
+        "question": "Are the lights off?",
+        "answer": "No",
+        "category": "object state recognition",
+        "question_id": "cd169f9f-139f-4f4a-9625-f69673790a88",
+        "episode_history": "004771"
+    },
+    {
+        "question": "Where is the water dispenser relative to the door?",
+        "answer": "Behind",
+        "category": "spatial understanding",
+        "question_id": "e6d3f923-1c75-4c6b-aba3-2c7677f9f109",
+        "episode_history": "004313"
+    },
+    {
+        "question": "Is there a fan present?",
+        "answer": "No",
+        "category": "object recognition",
+        "question_id": "b9c5e17b-22b7-4c55-9a8a-5139429310ff",
+        "episode_history": "005462"
+    },
+    {
+        "question": "What color are the window frames?",
+        "answer": "Black",
+        "category": "attribute recognition",
+        "question_id": "98976ab5-7d0b-4eba-9c7f-0f100ef176cd",
+        "episode_history": "005872"
+    },
+    {
+        "question": "What is the color of the chair?",
+        "answer": "Black",
+        "category": "attribute recognition",
+        "question_id": "f4777e8f-3d8f-4ade-ace2-6dfd64255c45",
+        "episode_history": "004421"
+    },
+    {
+        "question": "What is in the back room?",
+        "answer": "A desk",
+        "category": "object recognition",
+        "question_id": "5fc80554-ef7f-4b64-836c-6dc86a44b765",
+        "episode_history": "004771"
+    },
+    {
+        "question": "Is the fan closer to the desk or the shelf?",
+        "answer": "Desk",
+        "category": "spatial understanding",
+        "question_id": "4e4456a2-8fe7-4bdb-b0ca-ae04a736730a",
+        "episode_history": "005015"
+    },
+    {
+        "question": "Are the doors at the back of the room open or closed?",
+        "answer": "Closed",
+        "category": "object state recognition",
+        "question_id": "938dde95-5df6-4a90-a4c8-111e073eb1f9",
+        "episode_history": "004697"
+    },
+    {
+        "question": "What are the objects in the filing cabinets?",
+        "answer": "Books",
+        "category": "object recognition",
+        "question_id": "9febdc45-a64d-47ee-934c-d0bcab5b5a61",
+        "episode_history": "004001"
+    },
+    {
+        "question": "What is to the left of the dark cabinets?",
+        "answer": "A cart",
+        "category": "spatial understanding",
+        "question_id": "0c020816-5b09-4377-bbcb-08ca51fc756e",
+        "episode_history": "004001"
+    },
+    {
+        "question": "Is the door open?",
+        "answer": "Yes",
+        "category": "spatial understanding",
+        "question_id": "c7f97edd-3705-4954-9bf6-d235c3dd59db",
+        "episode_history": "004001"
+    },
+    {
+        "question": "What is the color of the frame around the door on the wall?",
+        "answer": "Brown",
+        "category": "attribute recognition",
+        "question_id": "f89595a4-d25b-4deb-9ffa-9a33923c0046",
+        "episode_history": "004005"
+    },
+    {
+        "question": "What is the color of the bookshelves?",
+        "answer": "Dark gray",
+        "category": "attribute recognition",
+        "question_id": "b9a65b65-c218-428d-8ee7-fdf5573d1eeb",
+        "episode_history": "004005"
+    },
+    {
+        "question": "What is located behind the open door?",
+        "answer": "A room with bookshelves",
+        "category": "spatial understanding",
+        "question_id": "4e791d2c-af9a-4c36-b920-5dc38ce23d48",
+        "episode_history": "004005"
+    },
+    {
+        "question": "What color are the filing cabinets in the room?",
+        "answer": "White",
+        "category": "attribute recognition",
+        "question_id": "bf94ef65-9991-4f91-bbe1-cd85c67e9da3",
+        "episode_history": "004010"
+    },
+    {
+        "question": "What type of lights are on the ceiling?",
+        "answer": "Fluorescent",
+        "category": "object recognition",
+        "question_id": "7c0ba86b-94b7-4efd-b7d5-ebbe14f17b8b",
+        "episode_history": "004010"
+    },
+    {
+        "question": "Are the filing cabinets to the left or right of the bookshelves?",
+        "answer": "Right",
+        "category": "spatial understanding",
+        "question_id": "1262f396-f10a-4750-ba42-6fb4298df66c",
+        "episode_history": "004010"
+    },
+    {
+        "question": "What is to the left of the bookcases?",
+        "answer": "Chairs",
+        "category": "spatial understanding",
+        "question_id": "a4488851-b4e4-4317-b03c-b74fd909260a",
+        "episode_history": "004015"
+    },
+    {
+        "question": "What kind of object is placed in front of the bookcase?",
+        "answer": "A box",
+        "category": "object recognition",
+        "question_id": "90ecca78-1bb1-4115-88fa-6e5d9b33ee93",
+        "episode_history": "004015"
+    },
+    {
+        "question": "What color is the frame of the picture on the wall?",
+        "answer": "Black",
+        "category": "attribute recognition",
+        "question_id": "f95ba6ac-3091-49fa-978f-8f056815d54c",
+        "episode_history": "004015"
+    },
+    {
+        "question": "What are the large structures at the back?",
+        "answer": "Bookshelves",
+        "category": "object recognition",
+        "question_id": "3f5fab11-eb36-4a61-8235-d265e3f24844",
+        "episode_history": "004020"
+    },
+    {
+        "question": "Is the gray storage cube behind or in front of the gray chairs?",
+        "answer": "Behind",
+        "category": "spatial understanding",
+        "question_id": "078cade0-068e-4a50-a79c-fa47e725fdc2",
+        "episode_history": "004020"
+    },
+    {
+        "question": "How many cabinets are in the back?",
+        "answer": "Two",
+        "category": "object recognition",
+        "question_id": "7f30f2de-b310-436d-b066-db2bbb6cada0",
+        "episode_history": "004020"
+    },
+    {
+        "question": "What is the large white object on the right side of the room?",
+        "answer": "Whiteboard",
+        "category": "object recognition",
+        "question_id": "dd33b79d-df8a-450c-b8ea-1347f3f79893",
+        "episode_history": "004025"
+    },
+    {
+        "question": "What color are the chairs on the left side of the room?",
+        "answer": "Gray",
+        "category": "attribute recognition",
+        "question_id": "fee27d13-8880-407f-962e-0d0920b2266f",
+        "episode_history": "004025"
+    },
+    {
+        "question": "What kind of furniture is located near the wall on the right side?",
+        "answer": "Office chairs",
+        "category": "object recognition",
+        "question_id": "5b60bf13-a299-4caa-9d81-e64a5bcb6e63",
+        "episode_history": "004025"
+    },
+    {
+        "question": "What is the rectangular object with items on display?",
+        "answer": "Bookshelf",
+        "category": "object recognition",
+        "question_id": "7482cbcc-3beb-47ef-ae75-ec62da37240b",
+        "episode_history": "004030"
+    },
+    {
+        "question": "What are the shelves on the bookshelf made of?",
+        "answer": "Metal",
+        "category": "attribute recognition",
+        "question_id": "cec3c79f-f065-45e0-8384-b1cd2f3932a1",
+        "episode_history": "004030"
+    },
+    {
+        "question": "What is to the right of the chairs?",
+        "answer": "A shelf with objects",
+        "category": "spatial understanding",
+        "question_id": "3ad466bf-dd2a-4f0e-af98-cdc39e612d6e",
+        "episode_history": "004030"
+    },
+    {
+        "question": "What is on the wall to the left?",
+        "answer": "A picture",
+        "category": "object recognition",
+        "question_id": "2bc24d28-87a6-4f0a-88f9-f71d734c2373",
+        "episode_history": "004035"
+    },
+    {
+        "question": "What is behind the row of chairs on the left?",
+        "answer": "A picture",
+        "category": "spatial understanding",
+        "question_id": "51896d38-4d0e-4fc2-ace6-829d4f5c8eae",
+        "episode_history": "004035"
+    },
+    {
+        "question": "What is on the floor to the left of the bookcases?",
+        "answer": "A cart with books",
+        "category": "object recognition",
+        "question_id": "5268d065-e437-4831-8408-a44312f9cc89",
+        "episode_history": "004035"
+    },
+    {
+        "question": "What kind of furniture is in the room?",
+        "answer": "Chairs, bookshelves, file cabinets, desks",
+        "category": "object recognition",
+        "question_id": "d7d1ff89-49d1-48fa-b293-1eceaab58552",
+        "episode_history": "004040"
+    },
+    {
+        "question": "What is the material of the floor?",
+        "answer": "Tile",
+        "category": "attribute recognition",
+        "question_id": "2e38f3e9-dc76-4c9d-8a09-dbb1f5691654",
+        "episode_history": "004040"
+    },
+    {
+        "question": "What is to the left of the white board?",
+        "answer": "A painting",
+        "category": "spatial understanding",
+        "question_id": "d3eb0120-ace8-4c74-ad22-350ae1105a87",
+        "episode_history": "004040"
+    },
+    {
+        "question": "How many chairs are on the left side of the room?",
+        "answer": "3",
+        "category": "object recognition",
+        "question_id": "5aa0327c-ea4c-43a3-bdc3-1ceb34db84fa",
+        "episode_history": "004040"
+    },
+    {
+        "question": "What shape are the ceiling lights?",
+        "answer": "Rectangle",
+        "category": "attribute recognition",
+        "question_id": "d6cac26c-bcc6-45d6-acf4-639c38608160",
+        "episode_history": "004045"
+    },
+    {
+        "question": "What color is the whiteboard?",
+        "answer": "White",
+        "category": "attribute recognition",
+        "question_id": "cbd77259-95ea-4eba-a34b-7de4e4cf67ba",
+        "episode_history": "004045"
+    },
+    {
+        "question": "What is the color of the wall where the whiteboard is located?",
+        "answer": "Brown",
+        "category": "attribute recognition",
+        "question_id": "9ab6d24b-a278-402f-b7f7-c8e3f9e42b9e",
+        "episode_history": "004050"
+    },
+    {
+        "question": "What shape is the conference table?",
+        "answer": "Rectangular",
+        "category": "attribute recognition",
+        "question_id": "aea176ed-40eb-4c87-a370-537dfbd1d9fc",
+        "episode_history": "004050"
+    },
+    {
+        "question": "Is the whiteboard empty?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "d50e9629-5fdf-41a6-a366-125a7ab100f5",
+        "episode_history": "004050"
+    },
+    {
+        "question": "Is there anything on the table?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "bc82b8ea-4653-4348-8224-5771763b34de",
+        "episode_history": "004055"
+    },
+    {
+        "question": "What is in between the whiteboard and the bookshelf?",
+        "answer": "File Cabinets",
+        "category": "spatial understanding",
+        "question_id": "fce9e4a8-faa0-4a32-852b-61cfaaf7a4bb",
+        "episode_history": "004055"
+    },
+    {
+        "question": "What is the object on the table?",
+        "answer": "A laptop",
+        "category": "object recognition",
+        "question_id": "89a8b5fd-e4ce-4db4-882a-c0f0e833c119",
+        "episode_history": "004055"
+    },
+    {
+        "question": "Are the bookshelves empty?",
+        "answer": "No",
+        "category": "object recognition",
+        "question_id": "5c9cfcab-8540-427b-814e-468ed224ad8e",
+        "episode_history": "004060"
+    },
+    {
+        "question": "Where is the whiteboard located relative to the conference chairs?",
+        "answer": "Behind them",
+        "category": "spatial understanding",
+        "question_id": "b5c4f574-cb58-4e5b-a24b-11737af31b1e",
+        "episode_history": "004060"
+    },
+    {
+        "question": "Is the picture on the wall big?",
+        "answer": "No",
+        "category": "attribute recognition",
+        "question_id": "e4be9f16-2e15-4ede-8e9b-89543bdb29ea",
+        "episode_history": "004060"
+    },
+    {
+        "question": "How many chairs are around the table?",
+        "answer": "Six",
+        "category": "object recognition",
+        "question_id": "68935458-a456-430f-8d1e-4a0267a1c3f8",
+        "episode_history": "004065"
+    },
+    {
+        "question": "How many whiteboards are in the scene?",
+        "answer": "Two",
+        "category": "object recognition",
+        "question_id": "63cdf307-ecee-42c9-b771-46a0132b5665",
+        "episode_history": "004065"
+    },
+    {
+        "question": "What is the orientation of the chairs to the table?",
+        "answer": "Around",
+        "category": "spatial understanding",
+        "question_id": "49b90a59-4754-4773-9bf3-4565ea6fc326",
+        "episode_history": "004065"
+    },
+    {
+        "question": "Are there multiple chairs around the table?",
+        "answer": "Yes",
+        "category": "spatial understanding",
+        "question_id": "4aaa8024-55d2-4bd9-ab2b-79e92876f1d4",
+        "episode_history": "004070"
+    },
+    {
+        "question": "Is there a window in the room?",
+        "answer": "No",
+        "category": "object recognition",
+        "question_id": "5a887245-09a3-422f-9815-d7510598430f",
+        "episode_history": "004070"
+    },
+    {
+        "question": "What are the items on the table to the right?",
+        "answer": "Bottles and cups",
+        "category": "object recognition",
+        "question_id": "0e2cd03c-457c-47c1-8c89-9dad76a5a9dc",
+        "episode_history": "004070"
+    },
+    {
+        "question": "Is there any art on the walls?",
+        "answer": "Yes",
+        "category": "object recognition",
+        "question_id": "ff57f335-16c2-4308-908c-5749b311e45c",
+        "episode_history": "004075"
+    },
+    {
+        "question": "What is the orientation of the whiteboards?",
+        "answer": "Horizontal",
+        "category": "attribute recognition",
+        "question_id": "c669fceb-137e-4519-8d2d-dfca77641155",
+        "episode_history": "004075"
+    },
+    {
+        "question": "What is to the right of the nearest chair to the camera?",
+        "answer": "A trash can",
+        "category": "spatial understanding",
+        "question_id": "d1e9c0f2-b03e-48c8-9ece-dac59698c720",
+        "episode_history": "004075"
+    },
+    {
+        "question": "Is there a trashcan under the conference table?",
+        "answer": "Yes",
+        "category": "spatial understanding",
+        "question_id": "06e2157b-bfac-4d4e-b960-d7f49ef63a4e",
+        "episode_history": "004080"
+    },
+    {
+        "question": "What kind of room is this?",
+        "answer": "Conference room",
+        "category": "object recognition",
+        "question_id": "91d6e921-2151-48cd-9cc1-4b1da6cba351",
+        "episode_history": "004080"
+    },
+    {
+        "question": "Are the chairs pushed in?",
+        "answer": "Yes",
+        "category": "spatial understanding",
+        "question_id": "b521f03c-2284-4210-97ec-a23757e5ab8c",
+        "episode_history": "004080"
+    },
+    {
+        "question": "What color are the walls in the office?",
+        "answer": "Green",
+        "category": "attribute recognition",
+        "question_id": "35aa6b71-8621-46b4-847e-74cb4a38455a",
+        "episode_history": "006501"
+    }
+]
