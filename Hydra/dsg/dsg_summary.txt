@@ -1,0 +1,37 @@
+1. SPARK_DSG_header:
+    - Project Name: main
+    - Version: 1.0.4 (major: 1, minor: 0, patch: 4)
+
+2. Directed Flag:
+    - Value: False
+    Explanation: The graph is not directed, meaning the relationships between nodes do not have a direction (i.e., no "source" and "target" relationship).
+
+3. Edges:
+    - Total Edges: 19,437
+    Description: Each edge connects two nodes and contains attributes such as weight and type (EdgeAttributes).
+    Example: An edge between nodes with IDs 8070450532247928840 and 8070450532247928835 has a weight of 0.4.
+    These edges represent relationships between objects or components in the scene.
+
+4. Layer IDs:
+    - Total Layers: 5
+    Explanation: The scene graph is divided into 5 layers, each possibly representing different levels of detail or grouping within the scene.
+
+5. Multigraph Flag:
+    - Value: False
+    Explanation: The graph does not allow multiple edges between the same pair of nodes.
+
+6. Nodes:
+    - Total Nodes: 7,157
+    Description: Each node represents an object or component in the scene. Each node contains several attributes:
+
+Bounding Box: Dimensions and center in the world coordinate system.
+Color: RGBA values indicating the color of the object.
+Position: The position of the object in the scene.
+ID: Unique identifier for each object.
+Layer: Specific layer assigned to the node.
+Semantic Label: Classification label for the object (e.g., 7 for a couch).
+Mesh Connections: Describes the object's structure or relationships with other objects in the scene.
+Example Nodes:
+
+Node 1: A 'couch' with bounding box dimensions [1.3, 0.98, 0.91] and positioned at [-14.86, 22.19, 1.47].
+Node 2: A different 'couch' with bounding box dimensions [1.4, 1.0, 0.85] and positioned at [-17.04, 21.42, 1.37].

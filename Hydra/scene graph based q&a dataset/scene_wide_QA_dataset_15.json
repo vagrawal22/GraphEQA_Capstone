@@ -1,0 +1,92 @@
+[
+  {
+    "question": "How many computers are in the office?",
+    "answer": "37",
+    "category": "Scene graph knowledge",
+    "question_id": "4a7b9c3d-6e2f-4a8b-b6c2-9d8e1a2b3c4d"
+  },
+  {
+    "question": "Which object appears the most?",
+    "answer": "computer",
+    "category": "Scene graph knowledge",
+    "question_id": "b1c2d3e4-5f6a-4a7b-b8d9-e0f1a2b3c4d5"
+  },
+  {
+    "question": "What is the rarest object in the office building?",
+    "answer": "painting",
+    "category": "Scene graph knowledge",
+    "question_id": "c8d9e0f1-6a7b-4c8d-b9a0-f2a3b4c5d6e7"
+  },
+  {
+    "question": "Are there more trashcans or couches in the scene?",
+    "answer": "trashcans",
+    "category": "Scene graph knowledge",
+    "question_id": "d5e6f7a8-7b8c-4d9e-a0b1-1c2d3e4f5a6b"
+  },
+  {
+    "question": "How many rooms are in the building?",
+    "answer": "10",
+    "category": "Scene graph knowledge",
+    "question_id": "e2f3a4b5-8c9d-4e0f-a1b2-2b3c4d5e6f7a"
+  },
+  {
+    "question": "What objects are in R(9)?",
+    "answer": "couch, trashcan, painting",
+    "category": "Scene graph knowledge",
+    "question_id": "f9a0b1c2-9d0e-4f1a-a2b3-3a4b5c6d7e8f"
+  },
+  {
+    "question": "Which rooms have 5 chairs?",
+    "answer": "R(1), R(4), R(6)",
+    "category": "Scene graph knowledge",
+    "question_id": "0a1b2c3d-a1e2-4d2b-a3c4-4b5c6d7e8f9a"
+  },
+  {
+    "question": "Which room has 1 couch?",
+    "answer": "R(9)",
+    "category": "Scene graph knowledge",
+    "question_id": "1b2c3d4e-b2f3-4e3c-a4d5-5c6d7e8f9a0b"
+  },
+  {
+    "question": "How many trashcans are in R(0)?",
+    "answer": "3",
+    "category": "Scene graph knowledge",
+    "question_id": "2c3d4e5f-c3a4-4f4d-a5e6-6d7e8f9a0b1c"
+  },
+  {
+    "question": "Which rooms are connected to R(0)?",
+    "answer": "R(1), R(2), R(3), R(4), R(6)",
+    "category": "Scene graph knowledge",
+    "question_id": "3d4e5f6a-d4b5-405e-a6f7-7e8f9a0b1c2d"
+  },
+  {
+    "question": "What room is adjacent to R(9)?",
+    "answer": "R(8)",
+    "category": "Scene graph knowledge",
+    "question_id": "4e5f6a7b-e5c6-4a6f-a7b8-8f9a0b1c2d3e"
+  },
+  {
+    "question": "How many plants are in the office?",
+    "answer": "12",
+    "category": "Scene graph knowledge",
+    "question_id": "5f6a7b8c-f6d7-4b7a-a8c9-9a0b1c2d3e4f"
+  },
+  {
+    "question": "Which object is more common: trashcan or couch?",
+    "answer": "trashcan",
+    "category": "Scene graph knowledge",
+    "question_id": "6a7b8c9d-07e8-4c8b-a9d0-0b1c2d3e4f5a"
+  },
+  {
+    "question": "Which room has only one trashcan?",
+    "answer": "R(5)",
+    "category": "Scene graph knowledge",
+    "question_id": "7b8c9d0e-18f9-4d9c-a0e1-1c2d3e4f5a6b"
+  },
+  {
+    "question": "How many rooms are adjacent to R(6)?",
+    "answer": "3",
+    "category": "Scene graph knowledge",
+    "question_id": "666f9c3d-6e2f-4a8b-b6c2-9d8e1a2b3c4d"
+  }
+]
