@@ -1,0 +1,33 @@
+import json
+
+# Load the JSON file
+file_path = "C:\\Users\\Kajal\\Downloads\\dsg_with_9_rooms.json"
+
+with open(file_path, "r") as f:
+    data = json.load(f)
+
+# Function to generate keyframe IDs based on timestamp
+def generate_keyframe_ids_by_timestamp(data):
+    nodes = data.get("nodes", [])
+    
+    # Extract unique timestamps
+    unique_timestamps = sorted(set(node.get("timestamp", 0) for node in nodes))
+    
+    # Create a mapping: timestamp -> keyframe_id
+    timestamp_to_keyframe = {timestamp: idx for idx, timestamp in enumerate(unique_timestamps)}
+    
+    # Assign keyframe_id based on timestamp mapping
+    for node in nodes:
+        node["attributes"]["keyframe_id"] = timestamp_to_keyframe.get(node.get("timestamp", 0), -1)
+
+    return data
+
+# Generate keyframe IDs
+updated_data = generate_keyframe_ids_by_timestamp(data)
+
+# Save the updated JSON file
+output_path = "C:\\Users\\Kajal\\Downloads\\dsg_with_fixed_keyframes.json"
+with open(output_path, "w") as f:
+    json.dump(updated_data, f, indent=4)
+
+print(f"Updated JSON saved to {output_path}")
