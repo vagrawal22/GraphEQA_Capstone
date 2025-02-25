@@ -1,0 +1,584 @@
+[
+  {
+    "question": "How many trashcans are present across all rooms?",
+    "answer": "15",
+    "category": "Scene graph knowledge",
+    "question_id": "d3b1205d-b548-45b9-929f-856d95c364a7"
+  },
+  {
+    "question": "What is the total count of objects in the entire office building?",
+    "answer": "108",
+    "category": "Scene graph knowledge",
+    "question_id": "8328a1c3-c497-492a-a67a-93b2a62a3b3c"
+  },
+  {
+    "question": "Which room contains exactly one trashcan?",
+    "answer": "R(3), R(5), R(7), and R(9)",
+    "category": "Scene graph knowledge",
+    "question_id": "9a57147e-a811-46a5-a802-5292b9301598"
+  },
+  {
+    "question": "Which room contains paintings, couches and plants?",
+    "answer": "R(3)",
+    "category": "Scene graph knowledge",
+    "question_id": "5f6e8a56-8139-41a1-a708-314168f0380a"
+  },
+  {
+    "question": "How many rooms have computer objects in them?",
+    "answer": "6",
+    "category": "Scene graph knowledge",
+    "question_id": "d858f97d-6b7d-4a9e-ba33-13d2645256c8"
+  },
+  {
+    "question": "Is the number of couches greater than the number of paintings?",
+    "answer": "Yes",
+    "category": "Scene graph knowledge",
+    "question_id": "6b2461bb-e807-4352-9275-b029d808d315"
+  },
+  {
+    "question": "How many rooms are connected to R(4)?",
+    "answer": "3",
+    "category": "Scene graph knowledge",
+    "question_id": "b8f5d706-5431-4744-b0ba-c9f3037a5c13"
+  },
+  {
+    "question": "What are all the objects found in R(1)?",
+    "answer": "trashcan, plant, computer, painting, chair",
+    "category": "Scene graph knowledge",
+    "question_id": "a713efc6-76a1-49e5-b91c-2e911d1f1685"
+  },
+  {
+    "question": "Which object has the lowest count in the office?",
+    "answer": "painting",
+    "category": "Scene graph knowledge",
+    "question_id": "7c63c9a7-8998-4044-b6f4-f567b98e9290"
+  },
+  {
+    "question": "How many chairs are located in R(4)?",
+    "answer": "5",
+    "category": "Scene graph knowledge",
+    "question_id": "7ed50b05-e409-4176-ad17-a99b774a1a42"
+  },
+  {
+    "question": "What objects do R(1) and R(2) have in common?",
+    "answer": "computer, chair",
+    "category": "Scene graph knowledge",
+    "question_id": "2e502443-2376-462f-a8ed-648cf5fd9898"
+  },
+  {
+    "question": "Are there more computers or chairs in the entire building?",
+    "answer": "computers",
+    "category": "Scene graph knowledge",
+    "question_id": "545cf493-5268-43e0-b93b-699b9a0cf66b"
+  },
+  {
+    "question": "Which room is adjacent to both R(6) and R(9)?",
+    "answer": "R(8)",
+    "category": "Scene graph knowledge",
+    "question_id": "15005723-a4c5-4686-a215-2c31ffaf78a6"
+  },
+  {
+    "question": "How many rooms are connected to R(0)?",
+    "answer": "5",
+    "category": "Scene graph knowledge",
+    "question_id": "27fd7d2a-d2c3-47a4-889f-90440af5d1c9"
+  },
+  {
+    "question": "What is the count of plants in R(6)?",
+    "answer": "6",
+    "category": "Scene graph knowledge",
+    "question_id": "300a3a44-7b36-411b-a4f3-a3f22f1ffc20"
+  },
+  {
+    "question": "How many total rooms are there in the office?",
+    "answer": "10",
+    "category": "Scene graph knowledge",
+    "question_id": "c1e35970-2873-4206-9b7c-6b494115c73d"
+  },
+  {
+    "question": "Which object appears most frequently in the office?",
+    "answer": "computer",
+    "category": "Scene graph knowledge",
+    "question_id": "dd694192-2f1b-449b-947f-3434c40a2080"
+  },
+  {
+    "question": "What objects are common to rooms R(0) and R(6)?",
+    "answer": "couch, plant, trashcan, computer, chair",
+    "category": "Scene graph knowledge",
+    "question_id": "6a318f3f-d108-4e07-bfdd-65813efc4121"
+  },
+  {
+    "question": "How many chairs are there in R(7)?",
+    "answer": "4",
+    "category": "Scene graph knowledge",
+    "question_id": "91ef7e94-e364-41a5-b361-32b88eb3a7a2"
+  },
+  {
+    "question": "Does R(5) have any computers?",
+    "answer": "No",
+    "category": "Scene graph knowledge",
+    "question_id": "e29c3319-08d6-40cb-bf2b-2170856d9691"
+  },
+  {
+    "question": "Which room only has couches, trashcans and paintings?",
+    "answer": "R(9)",
+    "category": "Scene graph knowledge",
+    "question_id": "41f0061a-437d-44b5-91e8-a9535b87b7e5"
+  },
+  {
+    "question": "How many objects are in R(0)?",
+    "answer": "10",
+    "category": "Scene graph knowledge",
+    "question_id": "b46d89fa-8c05-47e1-b27e-6287559d19e7"
+  },
+  {
+    "question": "What is the total number of computers in the office?",
+    "answer": "37",
+    "category": "Scene graph knowledge",
+    "question_id": "12c57667-9ef2-4071-a947-686457e4a11a"
+  },
+  {
+    "question": "Which rooms contain at least one painting?",
+    "answer": "R(1), R(3), R(7), R(8), R(9)",
+    "category": "Scene graph knowledge",
+    "question_id": "116f46e1-c1a2-4577-8139-4690e143b4d4"
+  },
+  {
+    "question": "How many couches are in R(0)?",
+    "answer": "4",
+    "category": "Scene graph knowledge",
+    "question_id": "2a98e45a-700e-4f49-9a3a-81f499b65d71"
+  },
+  {
+    "question": "How many plant objects are there in the entire building?",
+    "answer": "12",
+    "category": "Scene graph knowledge",
+    "question_id": "f43b7e22-0243-403d-8d3a-94a1b6c85c5b"
+  },
+  {
+    "question": "What is the most frequent object type in the office?",
+    "answer": "computer",
+    "category": "Scene graph knowledge",
+    "question_id": "7f7a9f16-146c-4542-86c9-d711a6a47e73"
+  },
+  {
+    "question": "Are there more plants or couches in the building?",
+    "answer": "There are more plants",
+    "category": "Scene graph knowledge",
+    "question_id": "2b60632b-5d23-42c5-a633-e481db9a80e7"
+  },
+  {
+    "question": "What objects are located in R(3)?",
+    "answer": "couch, painting, plant, trashcan",
+    "category": "Scene graph knowledge",
+    "question_id": "3e9e43b2-451f-48f6-a027-9bbd51f733d5"
+  },
+  {
+    "question": "How many trashcan objects are in the office?",
+    "answer": "15",
+    "category": "Scene graph knowledge",
+    "question_id": "3d5b3d7c-f3e6-49fa-a18c-68bb1e9e0786"
+  },
+  {
+    "question": "Which object appears the least in the office?",
+    "answer": "painting",
+    "category": "Scene graph knowledge",
+    "question_id": "0e8e5627-1e35-44c0-8d7b-eb6a89f34a5c"
+  },
+  {
+    "question": "Which rooms are adjacent to R(1)?",
+    "answer": "R(0), R(2)",
+    "category": "Scene graph knowledge",
+    "question_id": "45c81261-ef84-4027-972e-146d2d03426b"
+  },
+  {
+    "question": "Are there more trashcans or chairs in the building?",
+    "answer": "There are more chairs.",
+    "category": "Scene graph knowledge",
+    "question_id": "5f3dd68f-7720-475c-b2d1-e12603c95cf6"
+  },
+  {
+    "question": "How many couches are in the office?",
+    "answer": "11",
+    "category": "Scene graph knowledge",
+    "question_id": "6b949795-9721-412a-9e10-b82565192274"
+  },
+  {
+    "question": "Which room contains the fewest objects?",
+    "answer": "R(5)",
+    "category": "Scene graph knowledge",
+    "question_id": "9d830995-6147-40a5-97fa-c122687f57d7"
+  },
+  {
+    "question": "Which objects are in room R(8)?",
+    "answer": "computer, painting, chair",
+    "category": "Scene graph knowledge",
+    "question_id": "1b49d417-71c3-4a99-8a53-1ff8e56e7388"
+  },
+  {
+    "question": "How many paintings are there in the entire building?",
+    "answer": "8",
+    "category": "Scene graph knowledge",
+    "question_id": "9d6c0a33-a645-4333-a5f8-67c38992645f"
+  },
+  {
+    "question": "How many chairs are there in the office?",
+    "answer": "25",
+    "category": "Scene graph knowledge",
+    "question_id": "3a9d3981-28fa-4c15-9f65-8bb6f7130bb7"
+  },
+  {
+    "question": "Which room is only adjacent to room R(8)?",
+    "answer": "R(9)",
+    "category": "Scene graph knowledge",
+    "question_id": "ff2f3427-f582-4c44-92b4-9182f35194c2"
+  },
+  {
+    "question": "How many objects are in room R(0)?",
+    "answer": "10",
+    "category": "Scene graph knowledge",
+    "question_id": "a892dd28-a9a2-4c96-bf47-85011bb6db5a"
+  },
+  {
+    "question": "Which room contains only a trashcan?",
+    "answer": "R(5)",
+    "category": "Scene graph knowledge",
+    "question_id": "a7f9474f-3a34-469b-bbd2-307d41d54386"
+  },
+  {
+    "question": "Which rooms are connected to R(4)?",
+    "answer": "R(0), R(3), R(5)",
+    "category": "Scene graph knowledge",
+    "question_id": "a14d1e05-2746-4823-9886-04e7a77a1a67"
+  },
+  {
+    "question": "Which room contains only couch, trashcan, and painting objects?",
+    "answer": "R(9)",
+    "category": "Scene graph knowledge",
+    "question_id": "c25d5615-a324-4b2a-b487-34a11b12c933"
+  },
+  {
+    "question": "Are there more chairs than plants in the scene?",
+    "answer": "Yes",
+    "category": "Scene graph knowledge",
+    "question_id": "4c2b2f1b-44a1-485a-bb53-cb99946a1163"
+  },
+  {
+    "question": "What is the total number of plant objects in the scene?",
+    "answer": "12",
+    "category": "Scene graph knowledge",
+    "question_id": "22653662-9343-43a9-84b1-a8016b307493"
+  },
+  {
+    "question": "Which room contains paintings?",
+    "answer": "R(1), R(3), R(7), R(8), R(9)",
+    "category": "Scene graph knowledge",
+    "question_id": "d689ed60-8747-4949-8316-ef56a3d62a8f"
+  },
+  {
+    "question": "Which room contains 5 chairs?",
+    "answer": "No rooms contain exactly 5 chairs.",
+    "category": "Scene graph knowledge",
+    "question_id": "c844523f-6673-4f88-859a-490370e25983"
+  },
+  {
+    "question": "Which room is connected to room R(6)?",
+    "answer": "R(7), R(0), R(8)",
+    "category": "Scene graph knowledge",
+    "question_id": "09f99b26-e19c-4d7e-9527-b6759b085d14"
+  },
+  {
+    "question": "Which room contains 9 computers?",
+    "answer": "R(8)",
+    "category": "Scene graph knowledge",
+    "question_id": "a6992683-4187-4d58-b46a-617b3a631c3b"
+  },
+  {
+    "question": "How many plants are present across all rooms?",
+    "answer": "12",
+    "category": "Scene graph knowledge",
+    "question_id": "c0282a1a-9a39-4d5c-91e9-33b91d761765"
+  },
+  {
+    "question": "Which object appears the most frequently in the entire building?",
+    "answer": "computer",
+    "category": "Scene graph knowledge",
+    "question_id": "d3d61731-5939-422d-8bb7-748e8b6a8609"
+  },
+  {
+    "question": "How many rooms are connected to R(4)?",
+    "answer": "3",
+    "category": "Scene graph knowledge",
+    "question_id": "e7033865-e7b2-4986-912a-58b61798861a"
+  },
+  {
+    "question": "Are there fewer computers or couches in the office?",
+    "answer": "couches",
+    "category": "Scene graph knowledge",
+    "question_id": "4384917f-32f3-4316-b418-035b966b40b8"
+  },
+  {
+    "question": "List the objects that are present in R(3).",
+    "answer": "couch, painting, plant, trashcan",
+    "category": "Scene graph knowledge",
+    "question_id": "340a7305-02a2-4670-8a0d-49f75b8b9056"
+  },
+  {
+    "question": "How many trashcans are there in total?",
+    "answer": "15",
+    "category": "Scene graph knowledge",
+    "question_id": "b6191816-b329-4d29-a698-5e187b99d7d0"
+  },
+  {
+    "question": "Which room contains only one object?",
+    "answer": "R(5)",
+    "category": "Scene graph knowledge",
+    "question_id": "13f0f315-9d1e-4155-82ae-41b3ca4d06e2"
+  },
+  {
+    "question": "Which rooms are adjacent to R(6)?",
+    "answer": "R(7), R(0), R(8)",
+    "category": "Scene graph knowledge",
+    "question_id": "379e3a1c-f627-4ff9-8a4a-b977d618e640"
+  },
+  {
+    "question": "How many paintings are present in the entire scene?",
+    "answer": "8",
+    "category": "Scene graph knowledge",
+    "question_id": "f45dd7d3-192a-47e4-9b3f-0e659f11968b"
+  },
+  {
+    "question": "What object is the least common across all rooms?",
+    "answer": "painting",
+    "category": "Scene graph knowledge",
+    "question_id": "a9d9aa28-b291-41bb-b4f5-87977c98e42c"
+  },
+  {
+    "question": "Which room contains only a trashcan?",
+    "answer": "R(5)",
+    "category": "Scene graph knowledge",
+    "question_id": "8df3853c-2966-47b4-9630-9077716a6390"
+  },
+  {
+    "question": "Are there more couches or trashcans in the scene?",
+    "answer": "trashcans",
+    "category": "Scene graph knowledge",
+    "question_id": "953b954a-d734-4520-a57a-34960e1d27cf"
+  },
+  {
+    "question": "Which room has the most computers?",
+    "answer": "R(8)",
+    "category": "Scene graph knowledge",
+    "question_id": "7e42b92e-b1e4-416d-ac86-08a9607b2b72"
+  },
+  {
+    "question": "How many chairs are there across all rooms?",
+    "answer": "25",
+    "category": "Scene graph knowledge",
+    "question_id": "c17ab366-dfa5-4870-9667-5019016f9b0a"
+  },
+  {
+    "question": "List the objects present in room R(9).",
+    "answer": "couch, trashcan, painting",
+    "category": "Scene graph knowledge",
+    "question_id": "0442dd7c-315c-47e5-b6a9-286896b9e911"
+  },
+  {
+    "question": "How many rooms are adjacent to R(2)?",
+    "answer": "2",
+    "category": "Scene graph knowledge",
+    "question_id": "46373891-9d65-41f2-85f1-6438f396a89a"
+  },
+  {
+    "question": "Which room has one chair?",
+    "answer": "R(1)",
+    "category": "Scene graph knowledge",
+    "question_id": "c7b29524-2701-4289-8e26-16380d691884"
+  },
+  {
+    "question": "Are there more paintings or plants in the scene?",
+    "answer": "plants",
+    "category": "Scene graph knowledge",
+    "question_id": "616b2a36-5354-4f86-9db3-9e99f1275479"
+  },
+  {
+    "question": "How many rooms are directly connected to R(8)?",
+    "answer": "1",
+    "category": "Scene graph knowledge",
+    "question_id": "ef68c75b-ed76-456a-99a5-39f065479079"
+  },
+  {
+    "question": "How many objects are in R(8)?",
+    "answer": "12",
+    "category": "Scene graph knowledge",
+    "question_id": "53cf6b17-30bc-4a42-b267-0c58d0e68a4c"
+  },
+  {
+    "question": "What is the total count of chairs and couches combined?",
+    "answer": "36",
+    "category": "Scene graph knowledge",
+    "question_id": "a5886038-c3e3-431d-88b9-8d8c89f03c62"
+  },
+  {
+    "question": "Are there more trashcans or paintings?",
+    "answer": "trashcans",
+    "category": "Scene graph knowledge",
+    "question_id": "99c73366-5d6a-4b2e-959f-71177c38fd24"
+  },
+  {
+    "question": "Which room has the fewest distinct object types (excluding empty rooms)?",
+    "answer": "R(5), R(9)",
+    "category": "Scene graph knowledge",
+    "question_id": "7b382a65-d5ae-402e-b3cf-912a43586451"
+  },
+  {
+    "question": "How many rooms contain at least one computer?",
+    "answer": "6",
+    "category": "Scene graph knowledge",
+    "question_id": "12f3e4b1-29ff-41b9-9c2d-b8b5c6855657"
+  },
+  {
+    "question": "How many couches are present in the entire office?",
+    "answer": "11",
+    "category": "Scene graph knowledge",
+    "question_id": "a702c975-d92c-431e-af6d-e067e1c5f954"
+  },
+  {
+    "question": "Which object type has the highest count across all rooms?",
+    "answer": "computer",
+    "category": "Scene graph knowledge",
+    "question_id": "4d81b4c2-a15e-4253-b3a9-d68e85e10b32"
+  },
+  {
+    "question": "Which object is least frequent in the building?",
+    "answer": "painting",
+    "category": "Scene graph knowledge",
+    "question_id": "f95a20d8-1467-498c-a964-d2b952c704eb"
+  },
+  {
+    "question": "Are there more computers or chairs in the office?",
+    "answer": "computers",
+    "category": "Scene graph knowledge",
+    "question_id": "3bc7d164-d0a9-48e9-9b25-c490f26a1b37"
+  },
+  {
+    "question": "What objects are listed as being in room R(5)?",
+    "answer": "trashcan",
+    "category": "Scene graph knowledge",
+    "question_id": "2a1e5739-8c9a-4166-a9d0-c7a0a5f47f0b"
+  },
+  {
+    "question": "Which room contains exactly 4 plants?",
+    "answer": "None",
+    "category": "Scene graph knowledge",
+    "question_id": "8526f03c-446a-4a94-9417-4761f2b3b7b6"
+  },
+  {
+    "question": "To which rooms is room R(6) connected?",
+    "answer": "R(7), R(0), R(8)",
+    "category": "Scene graph knowledge",
+    "question_id": "9d431b65-837d-4d38-9c9a-524013b53487"
+  },
+  {
+    "question": "How many plants are in room R(0)?",
+    "answer": "1",
+    "category": "Scene graph knowledge",
+    "question_id": "5b1f400a-43ea-46d8-ba86-7c49b7e3815f"
+  },
+  {
+    "question": "How many trashcans are there in total across all rooms?",
+    "answer": "15",
+    "category": "Scene graph knowledge",
+    "question_id": "c806d73a-cfd8-434d-9854-84062a8e9761"
+  },
+  {
+    "question": "Which room contains the fewest chairs?",
+    "answer": "R(1)",
+    "category": "Scene graph knowledge",
+    "question_id": "c2f9a6a4-a1b9-4a35-be5b-c5a6e68890d1"
+  },
+  {
+    "question": "How many paintings are in the office?",
+    "answer": "8",
+    "category": "Scene graph knowledge",
+    "question_id": "107e9054-348a-4e62-8e6b-08060a8f8c1d"
+  },
+  {
+    "question": "Which room has no chairs?",
+    "answer": "R(3), R(5), and R(9)",
+    "category": "Scene graph knowledge",
+    "question_id": "27a8180a-7f86-4e8a-9177-90271f9b68bc"
+  },
+  {
+    "question": "How many computers are in room R(6)?",
+    "answer": "7",
+    "category": "Scene graph knowledge",
+    "question_id": "3a42f15e-6e5f-4e01-86c5-1f5e8f118a86"
+  },
+  {
+    "question": "Is room R(9) adjacent to R(0)?",
+    "answer": "No",
+    "category": "Scene graph knowledge",
+    "question_id": "4b7e312b-99b1-4734-b63d-058c4f20c83e"
+  },
+  {
+    "question": "How many objects are in R(9)?",
+    "answer": "3",
+    "category": "Scene graph knowledge",
+    "question_id": "5829b953-171f-4a25-8368-0b95f96d339b"
+  },
+  {
+    "question": "How many rooms contain plants?",
+    "answer": "4",
+    "category": "Scene graph knowledge",
+    "question_id": "65b10476-2d4a-45d1-bf2d-6f7732d3f07a"
+  },
+  {
+    "question": "Which room contains only one trashcan?",
+    "answer": "R(5)",
+    "category": "Scene graph knowledge",
+    "question_id": "7d3a92a1-77c1-43d3-a04f-7b49a11d159e"
+  },
+  {
+    "question": "What rooms are adjacent to both R(3) and R(4)?",
+    "answer": "R(0) and R(5)",
+    "category": "Scene graph knowledge",
+    "question_id": "8a047a6c-71d5-4723-9b8a-24d80a5356c7"
+  },
+  {
+    "question": "Which object appears the most often in room R(2)?",
+    "answer": "computer",
+    "category": "Scene graph knowledge",
+    "question_id": "969149a7-f155-48f7-a059-84d4503f8e53"
+  },
+  {
+    "question": "How many trashcans and chairs are in room R(1)?",
+    "answer": "4 trashcans, 5 chairs",
+    "category": "Scene graph knowledge",
+    "question_id": "a3659177-795b-4b36-b2e0-b4a4c679096f"
+  },
+  {
+    "question": "What objects do R(0) and R(1) have in common?",
+    "answer": "trashcan, computer, plant, chair",
+    "category": "Scene graph knowledge",
+    "question_id": "b1e3c8c6-7314-49d0-a631-cb4518e78584"
+  },
+  {
+    "question": "How many total objects are in room R(6)?",
+    "answer": "27",
+    "category": "Scene graph knowledge",
+    "question_id": "c97063a2-9045-4e36-8921-0c38628e1b1a"
+  },
+  {
+    "question": "Are there more chairs in R(7) or paintings in R(3)?",
+    "answer": "chairs in R(7)",
+    "category": "Scene graph knowledge",
+    "question_id": "d5f24563-7712-4624-8db3-ed333e465497"
+  },
+  {
+    "question": "Which room has the most objects?",
+    "answer": "R(6)",
+    "category": "Scene graph knowledge",
+    "question_id": "e28b1a49-1c28-4473-8265-44f8c88a4c2e"
+  }
+]
